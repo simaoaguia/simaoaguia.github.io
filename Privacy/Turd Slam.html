@@ -1,71 +1,319 @@
-Privacy Policy for Turd Slam
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Turd Slam</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+    }
 
-Effective Date: December 29, 2026
-Developer: Simão Aguiã
-App Package: com.turdslam.game
-Contact: simaoaguia+turdslam@gmail.com
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #38bdf8;
+        --accent-soft: #0c4a6e;
+      }
+    }
 
-This Privacy Policy explains how Turd Slam ("the App") handles information when you play the game on Android.
+    * {
+      box-sizing: border-box;
+    }
 
-1. Overview
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
 
-We do not require you to create an account, and we do not operate our own servers to collect or store your personal information. Game progress and preferences are saved locally on your device. However, the App uses third-party services provided by Google (Google AdMob, Google Play Billing, and Google Fonts) that may collect certain technical and usage data as described below.
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.06);
+    }
 
-2. Information Stored Locally on Your Device
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
 
-To make the game work, the App saves the following data locally on your device (via app/browser local storage):
+    h1 {
+      margin: 0 0 1rem;
+      font-size: 2rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
 
-Game progress (levels cleared, stars, scores, unlocks, and in-game currency/items)
-App settings (sound, music, vibration, graphics quality, language, HUD theme, seasonal mode)
-Your custom avatar configuration
-Your privacy/ad-consent preference
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.75rem 1.25rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      font-size: 0.92rem;
+    }
 
-This data stays on your device and is not uploaded to us.
+    .meta-item strong {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 0.15rem;
+    }
 
-3. Third-Party Services & Data They May Collect
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.3rem;
+      color: var(--text);
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
 
-Google AdMob (Advertising)
-We use Google AdMob to show optional rewarded video ads (and support ad placements). Depending on your consent choices and region, AdMob may collect and process:
+    h3 {
+      margin: 1.35rem 0 0.4rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
 
-Advertising ID (Android Advertising ID) and device identifiers
-IP address and approximate location (derived from IP address)
-Device information (model, OS version, language, screen size)
-Ad interaction data (impressions, clicks, rewards completed)
-Diagnostics and performance data (crash logs, load times)
+    p {
+      margin: 0 0 0.9rem;
+    }
 
-If you decline personalized ads (or have not consented where required), ads are requested as non-personalized ads.
-Google Privacy Policy: https://policies.google.com/privacy
-How Google uses information from apps that use its services: https://policies.google.com/technologies/partner-sites
+    ul {
+      margin: 0.5rem 0 1rem;
+      padding-left: 1.4rem;
+    }
 
-Google Play Billing (In-App Purchases)
-In-app purchases (such as VIP Unlimited Fun) are processed directly by Google Play. We do not collect, see, or store your payment card, bank account, or billing address. We only receive confirmation from Google Play of whether a product has been purchased so we can unlock it in the App.
-Google Play Terms & Privacy: https://policies.google.com/privacy
+    li {
+      margin-bottom: 0.35rem;
+    }
 
-Google Fonts
-When online, the App may load typography files from Google Fonts (fonts.googleapis.com / fonts.gstatic.com), which may receive your IP address and standard browser/device headers to deliver the font files.
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
 
-4. Your Privacy Choices & Consent
-In-App Controls: You can review or change your ad personalization preference at any time inside the App under Settings → Privacy.
-Device Controls: You can reset or delete your Android Advertising ID, or opt out of personalized advertising, in your device settings under Settings → Google → Ads (exact path varies by Android version).
-Resetting Local Data: You can clear your game progress inside the App via Settings → Reset Progress, or remove all locally stored data by clearing the App's storage or uninstalling the App.
-5. Data Retention & Security
-Locally stored game data remains on your device until you reset it or uninstall the App.
-Data collected by Google AdMob and Google Play is retained and protected in accordance with Google's own privacy and security policies.
-Because we do not operate backend servers for the App, we do not maintain a remote database of your personal data.
-6. Children's Privacy
+    a:hover {
+      text-decoration: underline;
+    }
 
-The App is not directed to children under the age of 13 (or the applicable minimum age in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal information through the App's third-party services, please contact us at [YOUR SUPPORT EMAIL].
+    .service-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0;
+    }
 
-7. International Users (EEA, UK, Switzerland & Other Regions)
+    .service-card h3 {
+      margin-top: 0;
+    }
 
-Where required by law (such as GDPR in the EEA/UK/Switzerland), we request your consent before serving personalized ads. You may withdraw or update your consent at any time using the in-app privacy settings.
+    .links-list {
+      margin-top: 0.6rem;
+      font-size: 0.92rem;
+    }
 
-8. Changes to This Privacy Policy
+    code {
+      background: var(--accent-soft);
+      color: var(--text);
+      padding: 0.15em 0.4em;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
 
-We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated Effective Date.
+    .contact-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem 1.25rem;
+      margin-top: 0.75rem;
+    }
 
-9. Contact Us
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
 
-If you have any questions about this Privacy Policy, please contact us at:
-simaoaguia+turdslam@gmail.com
-Simão Aguiã
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem 1.25rem;
+      }
+
+      h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Privacy Policy for Turd Slam</h1>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <strong>Effective Date</strong>
+          December 29, 2026
+        </div>
+        <div class="meta-item">
+          <strong>Developer</strong>
+          Simão Aguiã
+        </div>
+        <div class="meta-item">
+          <strong>App Package</strong>
+          <code>com.turdslam.game</code>
+        </div>
+        <div class="meta-item">
+          <strong>Contact</strong>
+          <a href="mailto:simaoaguia+turdslam@gmail.com">simaoaguia+turdslam@gmail.com</a>
+        </div>
+      </div>
+      <p style="margin-top: 1.25rem; margin-bottom: 0;">
+        This Privacy Policy explains how Turd Slam ("the App") handles information when you play the game on Android.
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        We do not require you to create an account, and we do not operate our own servers to collect or store your personal information. Game progress and preferences are saved locally on your device. However, the App uses third-party services provided by Google (Google AdMob, Google Play Billing, and Google Fonts) that may collect certain technical and usage data as described below.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Information Stored Locally on Your Device</h2>
+      <p>
+        To make the game work, the App saves the following data locally on your device (via app/browser local storage):
+      </p>
+      <ul>
+        <li>Game progress (levels cleared, stars, scores, unlocks, and in-game currency/items)</li>
+        <li>App settings (sound, music, vibration, graphics quality, language, HUD theme, seasonal mode)</li>
+        <li>Your custom avatar configuration</li>
+        <li>Your privacy/ad-consent preference</li>
+      </ul>
+      <p>This data stays on your device and is not uploaded to us.</p>
+    </section>
+
+    <section>
+      <h2>3. Third-Party Services &amp; Data They May Collect</h2>
+
+      <div class="service-card">
+        <h3>Google AdMob (Advertising)</h3>
+        <p>
+          We use Google AdMob to show optional rewarded video ads (and support ad placements). Depending on your consent choices and region, AdMob may collect and process:
+        </p>
+        <ul>
+          <li>Advertising ID (Android Advertising ID) and device identifiers</li>
+          <li>IP address and approximate location (derived from IP address)</li>
+          <li>Device information (model, OS version, language, screen size)</li>
+          <li>Ad interaction data (impressions, clicks, rewards completed)</li>
+          <li>Diagnostics and performance data (crash logs, load times)</li>
+        </ul>
+        <p>
+          If you decline personalized ads (or have not consented where required), ads are requested as non-personalized ads.
+        </p>
+        <div class="links-list">
+          <div>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></div>
+          <div>How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></div>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <h3>Google Play Billing (In-App Purchases)</h3>
+        <p>
+          In-app purchases (such as VIP Unlimited Fun) are processed directly by Google Play. We do not collect, see, or store your payment card, bank account, or billing address. We only receive confirmation from Google Play of whether a product has been purchased so we can unlock it in the App.
+        </p>
+        <div class="links-list">
+          Google Play Terms &amp; Privacy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <h3>Google Fonts</h3>
+        <p>
+          When online, the App may load typography files from Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>), which may receive your IP address and standard browser/device headers to deliver the font files.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Your Privacy Choices &amp; Consent</h2>
+      <ul>
+        <li><strong>In-App Controls:</strong> You can review or change your ad personalization preference at any time inside the App under <strong>Settings &rarr; Privacy</strong>.</li>
+        <li><strong>Device Controls:</strong> You can reset or delete your Android Advertising ID, or opt out of personalized advertising, in your device settings under <strong>Settings &rarr; Google &rarr; Ads</strong> (exact path varies by Android version).</li>
+        <li><strong>Resetting Local Data:</strong> You can clear your game progress inside the App via <strong>Settings &rarr; Reset Progress</strong>, or remove all locally stored data by clearing the App's storage or uninstalling the App.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Data Retention &amp; Security</h2>
+      <ul>
+        <li>Locally stored game data remains on your device until you reset it or uninstall the App.</li>
+        <li>Data collected by Google AdMob and Google Play is retained and protected in accordance with Google's own privacy and security policies.</li>
+        <li>Because we do not operate backend servers for the App, we do not maintain a remote database of your personal data.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Children's Privacy</h2>
+      <p>
+        The App is not directed to children under the age of 13 (or the applicable minimum age in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal information through the App's third-party services, please contact us at <a href="mailto:simaoaguia+turdslam@gmail.com">simaoaguia+turdslam@gmail.com</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. International Users (EEA, UK, Switzerland &amp; Other Regions)</h2>
+      <p>
+        Where required by law (such as GDPR in the EEA/UK/Switzerland), we request your consent before serving personalized ads. You may withdraw or update your consent at any time using the in-app privacy settings.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated Effective Date.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+      <div class="contact-box">
+        <div><strong>Simão Aguiã</strong></div>
+        <div><a href="mailto:simaoaguia+turdslam@gmail.com">simaoaguia+turdslam@gmail.com</a></div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Simão Aguiã &bull; Turd Slam (<code>com.turdslam.game</code>)
+    </footer>
+  </main>
+</body>
+</html>
